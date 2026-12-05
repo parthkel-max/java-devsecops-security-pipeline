@@ -26,7 +26,7 @@ During pipeline testing, **Gate 3 (Trivy)** caught real `HIGH`-severity vulnerab
 
 ### Step 2: Patching the Dockerfile & Turning All 3 Gates Green ✅
 Remediated by hardening `Dockerfile` with automated OS security patching (`apk update && apk upgrade --no-cache`) and re-running the pipeline:
-![All 3 DevSecOps Gates Green](pipeline-all-green.png)
+![All 3 DevSecOps Gates Green](pipeline.png)
 
 ---
 
