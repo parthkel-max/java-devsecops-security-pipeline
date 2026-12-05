@@ -1,5 +1,8 @@
 FROM eclipse-temurin:21-jdk-alpine
 
+# Patch HIGH-severity OpenSSL & BusyBox CVEs detected by Trivy
+RUN apk update && apk upgrade --no-cache
+
 # Security Best Practice: Create a non-root user and group
 RUN addgroup -S appgroup && adduser -S appuser -G appgroup
 
