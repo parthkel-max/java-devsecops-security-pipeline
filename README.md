@@ -1,12 +1,5 @@
 # 🔐 Automated Java & Docker DevSecOps Security Pipeline
 
-![CI/CD Security Gate](https://shields.io)
-![Java](https://shields.io)
-![Docker](https://shields.io)
-![Trivy](https://shields.io)
-
-> **3 Automated Security Gates** | **Non-Root Container Hardening** | **Verified CVE Catch & Remediation**
-
 Waiting until production to discover leaked credentials or critical container vulnerabilities puts applications at risk. This project implements an automated **"Shift-Left" DevSecOps CI/CD pipeline** using **GitHub Actions**, **Java 21**, and **Docker**. Every `git push` triggers three automated security gates that **fail the build (`exit-code: 1`)** if secrets, OWASP code flaws, or `HIGH`/`CRITICAL` CVEs are detected.
 
 ---
