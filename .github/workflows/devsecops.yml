@@ -52,7 +52,8 @@ jobs:
         run: docker build -t secure-java-microservice:${{ github.sha }} .
 
       - name: Run Trivy Vulnerability Scanner (Fail on CRITICAL/HIGH)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@master
+
         with:
           image-ref: 'secure-java-microservice:${{ github.sha }}'
           format: 'table'
